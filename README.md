@@ -121,7 +121,7 @@ I am focused on developing practical skills, technical documentation, English co
 
 ## Contact
 
-* GitHub: [@costalucas248](https://github.com/costalucas248)
+* GitHub: [@costalucas248](https://github.com/lcsrj)
 * Email: [costalucas248@gmail.com](mailto:costalucas248@gmail.com)
 
 <!--
